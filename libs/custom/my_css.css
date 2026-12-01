@@ -13,10 +13,13 @@ h4 {
 .main-description .fa {
   font-size: 22px;
   margin-top: 5px; }
-.main-description .job-market {
+.job-market-section {
+  padding: 2rem 0; }
+.job-market-section .job-market {
   color: #c0392b;
+  font-size: 1.8rem;
   font-weight: 600;
-  margin-top: 4px; }
+  margin-bottom: 0; }
 .paper {
   margin-bottom: 20px }
 .paper .title {
